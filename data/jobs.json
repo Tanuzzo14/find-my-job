@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T06:18:22.645Z",
+  "generated_at": "2026-12-04T06:13:17.829Z",
   "sources": {
     "netflix": {
       "ok": true,
@@ -50,13 +50,6 @@
           "location": null,
           "department": null,
           "url": "https://www.google.com/about/careers/applications/jobs/results/95834620284543686-customer-growth-associate-google-customer-solutions-dutch-market-english-dutch",
-          "updated": null
-        },
-        {
-          "title": "Ad Solution Expert Dv360 Italian English",
-          "location": null,
-          "department": null,
-          "url": "https://www.google.com/about/careers/applications/jobs/results/75371457982407366-ad-solution-expert-dv360-italian-english",
           "updated": null
         },
         {
@@ -148,6 +141,13 @@
           "location": null,
           "department": null,
           "url": "https://www.google.com/about/careers/applications/jobs/results/95842760321311430-account-strategist-small-business-services-english-czechslovak",
+          "updated": null
+        },
+        {
+          "title": "Account Strategist Midmarket Sales Google Customer Solutions Greek English",
+          "location": null,
+          "department": null,
+          "url": "https://www.google.com/about/careers/applications/jobs/results/102647677782500038-account-strategist-midmarket-sales-google-customer-solutions-greek-english",
           "updated": null
         }
       ]

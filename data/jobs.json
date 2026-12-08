@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T06:18:28.196Z",
+  "generated_at": "2026-12-08T06:13:14.189Z",
   "sources": {
     "netflix": {
       "ok": true,
@@ -10,6 +10,13 @@
       "ok": true,
       "count": 20,
       "jobs": [
+        {
+          "title": "Account Strategist Midmarket Sales Belgium English Dutch",
+          "location": null,
+          "department": null,
+          "url": "https://www.google.com/about/careers/applications/jobs/results/83951502338466502-account-strategist-midmarket-sales-belgium-english-dutch",
+          "updated": null
+        },
         {
           "title": "Account Strategist Midmarket Sales Google Customer Solutions German Market",
           "location": null,
@@ -123,10 +130,10 @@
           "updated": null
         },
         {
-          "title": "Account Manager France",
+          "title": "Account Strategist Mms Google Customer Solutions Market Emerging Europe",
           "location": null,
           "department": null,
-          "url": "https://www.google.com/about/careers/applications/jobs/results/87283113838682822-account-manager-france",
+          "url": "https://www.google.com/about/careers/applications/jobs/results/142330175294448326-account-strategist-mms-google-customer-solutions-market-emerging-europe",
           "updated": null
         },
         {
@@ -134,13 +141,6 @@
           "location": null,
           "department": null,
           "url": "https://www.google.com/about/careers/applications/jobs/results/77942354538832582-account-manager-german",
-          "updated": null
-        },
-        {
-          "title": "Associate Account Strategist Sbs Engage Google Customer Solutions English Polish",
-          "location": null,
-          "department": null,
-          "url": "https://www.google.com/about/careers/applications/jobs/results/78587852689941190-associate-account-strategist-sbs-engage-google-customer-solutions-english-polish",
           "updated": null
         },
         {

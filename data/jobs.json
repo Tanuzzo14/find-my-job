@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T06:21:28.559Z",
+  "generated_at": "2026-12-15T06:16:15.589Z",
   "sources": {
     "netflix": {
       "ok": true,
@@ -11,17 +11,17 @@
       "count": 20,
       "jobs": [
         {
-          "title": "Account Strategist Midmarket Sales Belgium English Dutch",
-          "location": null,
-          "department": null,
-          "url": "https://www.google.com/about/careers/applications/jobs/results/83951502338466502-account-strategist-midmarket-sales-belgium-english-dutch",
-          "updated": null
-        },
-        {
           "title": "Account Strategist Midmarket Sales Google Customer Solutions German Market",
           "location": null,
           "department": null,
           "url": "https://www.google.com/about/careers/applications/jobs/results/90693674085556934-account-strategist-midmarket-sales-google-customer-solutions-german-market",
+          "updated": null
+        },
+        {
+          "title": "Account Strategist Midmarket Sales Belgium English Dutch",
+          "location": null,
+          "department": null,
+          "url": "https://www.google.com/about/careers/applications/jobs/results/83951502338466502-account-strategist-midmarket-sales-belgium-english-dutch",
           "updated": null
         },
         {
@@ -95,6 +95,13 @@
           "updated": null
         },
         {
+          "title": "Account Manager Large Customer Sales Greek",
+          "location": null,
+          "department": null,
+          "url": "https://www.google.com/about/careers/applications/jobs/results/138953798423847622-account-manager-large-customer-sales-greek",
+          "updated": null
+        },
+        {
           "title": "Account Manager Lcs Enterprise German Market English German",
           "location": null,
           "department": null,
@@ -116,10 +123,10 @@
           "updated": null
         },
         {
-          "title": "Profitability Consultant Global Business Solutions Customer Experience Ux",
+          "title": "Marketing Analyst Ads Marketing Emea",
           "location": null,
           "department": null,
-          "url": "https://www.google.com/about/careers/applications/jobs/results/98264069609267910-profitability-consultant-global-business-solutions-customer-experience-ux",
+          "url": "https://www.google.com/about/careers/applications/jobs/results/124294559646524102-marketing-analyst-ads-marketing-emea",
           "updated": null
         },
         {
@@ -141,13 +148,6 @@
           "location": null,
           "department": null,
           "url": "https://www.google.com/about/careers/applications/jobs/results/90934993533969094-account-strategist-smb-sales-google-customer-solutions-finnish-market",
-          "updated": null
-        },
-        {
-          "title": "Account Executive Emea Apps New Business Russian English",
-          "location": null,
-          "department": null,
-          "url": "https://www.google.com/about/careers/applications/jobs/results/101890478001005254-account-executive-emea-apps-new-business-russian-english",
           "updated": null
         }
       ]

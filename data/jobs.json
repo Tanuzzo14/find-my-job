@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T06:11:50.278Z",
+  "generated_at": "2026-12-18T06:11:54.696Z",
   "sources": {
     "netflix": {
       "ok": true,
@@ -8,7 +8,7 @@
     },
     "google": {
       "ok": true,
-      "count": 20,
+      "count": 19,
       "jobs": [
         {
           "title": "Account Executive New Business Sales Uki English",
@@ -141,13 +141,6 @@
           "location": null,
           "department": null,
           "url": "https://www.google.com/about/careers/applications/jobs/results/90934993533969094-account-strategist-smb-sales-google-customer-solutions-finnish-market",
-          "updated": null
-        },
-        {
-          "title": "Account Executive Emea Apps New Business Russian English",
-          "location": null,
-          "department": null,
-          "url": "https://www.google.com/about/careers/applications/jobs/results/101890478001005254-account-executive-emea-apps-new-business-russian-english",
           "updated": null
         }
       ]

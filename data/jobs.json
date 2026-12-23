@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T06:12:35.925Z",
+  "generated_at": "2026-12-23T06:11:59.524Z",
   "sources": {
     "netflix": {
       "ok": true,
@@ -8,7 +8,7 @@
     },
     "google": {
       "ok": true,
-      "count": 20,
+      "count": 15,
       "jobs": [
         {
           "title": "Account Executive New Business Sales Uki English",
@@ -29,20 +29,6 @@
           "location": null,
           "department": null,
           "url": "https://www.google.com/about/careers/applications/jobs/results/89081098012631750-account-strategist-smb-sales-google-customer-solutions-dutch-market",
-          "updated": null
-        },
-        {
-          "title": "Strategic Partner Manager Sellside Southern Europe English Portuguese Spanish",
-          "location": null,
-          "department": null,
-          "url": "https://www.google.com/about/careers/applications/jobs/results/77557455675892422-strategic-partner-manager-sellside-southern-europe-english-portuguese-spanish",
-          "updated": null
-        },
-        {
-          "title": "Account Strategist Smb Engage Google Customer Solutions Dach Market German English",
-          "location": null,
-          "department": null,
-          "url": "https://www.google.com/about/careers/applications/jobs/results/85225243609572038-account-strategist-smb-engage-google-customer-solutions-dach-market-german-english",
           "updated": null
         },
         {
@@ -67,13 +53,6 @@
           "updated": null
         },
         {
-          "title": "Account Strategist Small Business Sales",
-          "location": null,
-          "department": null,
-          "url": "https://www.google.com/about/careers/applications/jobs/results/119482216295080646-account-strategist-small-business-sales",
-          "updated": null
-        },
-        {
           "title": "Account Strategist Midmarket Sales Google Customer Solutions Netherlands Market English Dutch",
           "location": null,
           "department": null,
@@ -85,13 +64,6 @@
           "location": null,
           "department": null,
           "url": "https://www.google.com/about/careers/applications/jobs/results/101700119681737414-associate-account-strategist-sbs-engage-google-customer-solutions-austria-and-switzerland-german-english",
-          "updated": null
-        },
-        {
-          "title": "Account Manager Large Customer Sales Greek",
-          "location": null,
-          "department": null,
-          "url": "https://www.google.com/about/careers/applications/jobs/results/138953798423847622-account-manager-large-customer-sales-greek",
           "updated": null
         },
         {
@@ -116,10 +88,10 @@
           "updated": null
         },
         {
-          "title": "Marketing Analyst Ads Marketing Emea",
+          "title": "Account Executive New Business Sales Northern Europe Multiple Languages",
           "location": null,
           "department": null,
-          "url": "https://www.google.com/about/careers/applications/jobs/results/124294559646524102-marketing-analyst-ads-marketing-emea",
+          "url": "https://www.google.com/about/careers/applications/jobs/results/116337235082519238-account-executive-new-business-sales-northern-europe-multiple-languages",
           "updated": null
         },
         {
@@ -141,13 +113,6 @@
           "location": null,
           "department": null,
           "url": "https://www.google.com/about/careers/applications/jobs/results/90934993533969094-account-strategist-smb-sales-google-customer-solutions-finnish-market",
-          "updated": null
-        },
-        {
-          "title": "Account Executive New Business Sales Northern Europe Multiple Languages",
-          "location": null,
-          "department": null,
-          "url": "https://www.google.com/about/careers/applications/jobs/results/95763379662004934-account-executive-new-business-sales-northern-europe-multiple-languages",
           "updated": null
         }
       ]
